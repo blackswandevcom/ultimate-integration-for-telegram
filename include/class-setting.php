@@ -123,7 +123,7 @@ if (!class_exists("Ultimate_Integration_Telegram_Setting")) {
       <div class="wrap">
         <!-- region head and success message -->
         <h1 class="page-title-heading">
-          <img src="<?= $this->assets_url; ?>/pigmentdev.svg" alt="pigment-dev" style="vertical-align: middle;width: 2rem;" />&nbsp;
+          <img src="<?= $this->assets_url; ?>/blackswandev.svg" alt="BlackSwanDev" style="vertical-align: middle;width: 2rem;" />&nbsp;
           <strong style="font-weight:900;"><?php echo esc_html($this->title); ?></strong> <sup style="font-size: small;">v.<?php echo esc_html($this->version); ?></sup>
         </h1>
         <form method="post" action="options.php">

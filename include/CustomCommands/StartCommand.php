@@ -39,7 +39,7 @@ _this chat id is unique and private, tap and copy it._
       "parse_mode" => "markdown",
       "protect_content" => true,
       "disable_web_page_preview" => true,
-      "reply_markup" => ["inline_keyboard" => [[["text"=>"🛟 Need Help? Get Instant Support", "url"=>"https://t.me/pigment_dev"]]]],
+      "reply_markup" => ["inline_keyboard" => [[["text"=>"🛟 Need Help? Get Instant Support", "url"=>"https://t.me/amirhp_com"]]]],
     ));
   }
 }

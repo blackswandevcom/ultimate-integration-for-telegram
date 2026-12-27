@@ -36,7 +36,7 @@ class GenericmessageCommand extends SystemCommand {
                 "parse_mode" => "markdown",
                 "protect_content" => true,
                 "disable_web_page_preview" => true,
-                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/pigment_dev"]]]],
+                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/amirhp_com"]]]],
             ));
         }elseif ($forward_from) {
             $msg = "Forward Detected, but from a private user/bot.\n\n"
@@ -47,7 +47,7 @@ class GenericmessageCommand extends SystemCommand {
                 "parse_mode" => "markdown",
                 "protect_content" => true,
                 "disable_web_page_preview" => true,
-                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/pigment_dev"]]]],
+                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/amirhp_com"]]]],
             ));
         }elseif ($forward_sender_name) {
             $msg = "Forward Detected, but the sender's name is hidden.\n\n"
@@ -58,7 +58,7 @@ class GenericmessageCommand extends SystemCommand {
                 "parse_mode" => "markdown",
                 "protect_content" => true,
                 "disable_web_page_preview" => true,
-                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/pigment_dev"]]]],
+                "reply_markup" => ["inline_keyboard" => [[["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/amirhp_com"]]]],
             ));
         }
         // if message is not forwarded then do the default command and etc

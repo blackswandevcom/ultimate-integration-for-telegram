@@ -26,7 +26,7 @@ class GenericCommand extends SystemCommand {
       "reply_to_message_id"      => $message->getMessageId() ?? null,
       "protect_content"          => true,
       "disable_web_page_preview" => true,
-      "reply_markup" => ["inline_keyboard" => [[["text"=>"🛟 Need Help? Get Instant Support", "url"=>"https://t.me/pigment_dev"]]]],
+      "reply_markup" => ["inline_keyboard" => [[["text"=>"🛟 Need Help? Get Instant Support", "url"=>"https://t.me/amirhp_com"]]]],
     ));
   }
 }

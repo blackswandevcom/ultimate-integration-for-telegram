@@ -1694,7 +1694,7 @@ msgid ""
 msgstr ""
 
 #. Author of the plugin/theme
-msgid "pigmentdev"
+msgid "BlackSwanDev"
 msgstr ""
 
 #. Author URI of the plugin/theme

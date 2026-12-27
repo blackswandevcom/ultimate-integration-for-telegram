@@ -189,7 +189,7 @@ This plugin is provided "as is" without any warranties, express or implied. Whil
 ## Contribution and Support
 We welcome contributions to improve the plugin! If you have feature requests, bug reports, or suggestions, please create a GitHub issue or pull request.
 
-For support, contact us at **[support (@) pigment (.) dev](mailto:support@pigment.dev)**.
+For support, contact us at **[support (@) blackswandev (.) com](mailto:support@blackswandev.com)**.
 
 ---
 
@@ -205,6 +205,10 @@ Please report security bugs found in the source code of the Ultimate Integration
 ---
 
 ## Changelog
+
+#### v1.5.5 | 2026-12-27 | 1405-10-06
+* The plugin is now published by BlackSwanDev. Support links and the settings page logo are updated.
+* Tested with WordPress 7.1.
 
 #### v1.5.4 | 2025-09-04 | 1404-06-13
 * Two New Integration Added; **Gravity Forms** and **Contact Form 7** 🔥🎉

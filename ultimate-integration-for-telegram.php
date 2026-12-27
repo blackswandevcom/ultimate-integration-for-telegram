@@ -2,16 +2,15 @@
 /*
  * Plugin Name: Ultimate Integration for Telegram
  * Description: Integrate Telegram with WordPress, WooCommerce, and a wide range of plugins. Send customized notifications to channels, groups, bots, or private chats with built-in advanced translation and string replacement tools.
- * Version: 1.5.4
+ * Version: 1.5.5
  * Stable tag: 1.5.4
  * Author: BlackSwanDev
  * Author URI: https://blackswandev.com/
  * Plugin URI: https://github.com/blackswandevcom/ultimate-integration-for-telegram/
- * Contributors: amirhpcom, pigmentdev
+ * Contributors: blackswanlab, amirhpcom
  * Tags: woocommerce, telegram, notification
  * Requires PHP: 7.4
  * Requires at least: 5.0
- * Tested up to: 6.8
  * WC requires at least: 5.0
  * WC tested up to: 10.1
  * Text Domain: ultimate-integration-for-telegram
@@ -40,7 +39,7 @@ if (!class_exists("Notifier")) {
     protected $title = "Ultimate Integration for Telegram";
     protected $db_slug = "ultimate-integration-for-telegram";
     protected $setting_key = "ultimate_integrations_telegram__settings";
-    protected $version = "1.5.4";
+    protected $version = "1.5.5";
     protected $title_small = "Telegram";
     protected $assets_url;
     protected $hook_url;
@@ -130,7 +129,7 @@ if (!class_exists("Notifier")) {
     public function get_notifications_by_type($type = []) {
       $all_notif = $this->read("notifications");
       if (empty($all_notif)) return [];
-      $all_notif = json_decode($all_notif);
+      $all_notif = json_decode((string) $all_notif);
       if (!is_array($all_notif) || empty($all_notif)) return [];
       if (!empty($type)) {
         $all_notif = array_filter($all_notif, function ($arg) use ($type) {
@@ -295,7 +294,7 @@ if (!class_exists("Notifier")) {
             $message = $message;
             $markup = [
               [
-                ["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/pigment_dev"],
+                ["text" => "🛟 Need Help? Get Instant Support", "url" => "https://t.me/amirhp_com"],
               ],
               [
                 ["text" => "⚙️ Setting", "url" => admin_url("options-general.php?page=" . $this->td)],
@@ -422,7 +421,7 @@ if (!class_exists("Notifier")) {
     #region string-replace and translate-replace >>>>>>>>>>>>>
     public function gettext_translate($translated_text, $text_to_translate, $domain) {
       try {
-        $debug = json_decode($this->gettext_replace);
+        $debug = json_decode((string) $this->gettext_replace);
         if (isset($debug->gettext)) {
           foreach ($debug->gettext as $obj) {
             $original    = trim($obj->original);
@@ -462,7 +461,7 @@ if (!class_exists("Notifier")) {
     }
     public function str_replace_translate($content) {
       try {
-        $debug = json_decode($this->str_replace);
+        $debug = json_decode((string) $this->str_replace);
         if (isset($debug->gettext)) {
           foreach ($debug->gettext as $obj) {
             if ("yes" != $obj->active) continue;
@@ -481,7 +480,7 @@ if (!class_exists("Notifier")) {
     public function buffer_start_replace_translate() {
       ob_start(function ($content) {
         try {
-          $debug = json_decode($this->str_replace);
+          $debug = json_decode((string) $this->str_replace);
           if (isset($debug->gettext)) {
             foreach ($debug->gettext as $obj) {
               if ("yes" != $obj->active) continue;

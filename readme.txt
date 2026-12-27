@@ -1,13 +1,13 @@
 === Ultimate Integration for Telegram ===
-Version: 1.5.4
-Stable tag: 1.5.4
+Version: 1.5.5
+Stable tag: 1.5.5
 Author: BlackSwanDev
-Donate link: https://pigment.dev/contact/
+Donate link: https://blackswandev.com/#contact
 Author URI: https://blackswandev.com/
 Plugin URI: https://github.com/blackswandevcom/ultimate-integration-for-telegram/
-Contributors: amirhpcom, pigmentdev
+Contributors: blackswanlab, amirhpcom
 Tags: woocommerce, telegram, notification, automation
-Tested up to: 6.8
+Tested up to: 7.1
 WC requires at least: 5.0
 WC tested up to: 10.1
 Text Domain: ultimate-integration-for-telegram
@@ -192,7 +192,7 @@ We welcome contributions to improve the plugin! If you have feature requests, bu
 
 Github Repository: [https://github.com/blackswandevcom/ultimate-integration-for-telegram](https://github.com/blackswandevcom/ultimate-integration-for-telegram)
 
-For support, contact us at **[support (at) pigment (dot) dev](mailto:support@pigment.dev)**.
+For support, contact us at **[support (at) blackswandev (dot) com](mailto:support@blackswandev.com)**.
 
 
 == Third-Party & External Resources Used ==
@@ -250,6 +250,10 @@ Yes, it supports major WooCommerce add-ons like WooCommerce Subscription, WooCom
 == Upgrade Notice ==
 Upgrade to enjoy the latest features and stability improvements.
 
+= v1.5.5 | 2026-12-27 | 1405-10-06 =
+* The plugin is now published by BlackSwanDev. Support links and the settings page logo are updated.
+* Tested with WordPress 7.1.
+
 = v1.5.4 | 2025-09-04 | 1404-06-13 =
 * Two New Integration Added; **Gravity Forms** and **Contact Form 7** 🔥🎉
 * Improved stability and minor bug fixes.
@@ -272,6 +276,10 @@ For the full changelog, please view the [Github Repository](https://github.com/b
 
 
 == Changelog ==
+
+= v1.5.5 | 2026-12-27 | 1405-10-06 =
+* The plugin is now published by BlackSwanDev. Support links and the settings page logo are updated.
+* Tested with WordPress 7.1.
 
 = v1.5.4 | 2025-09-04 | 1404-06-13 =
 * Two New Integration Added; **Gravity Forms** and **Contact Form 7** 🔥🎉

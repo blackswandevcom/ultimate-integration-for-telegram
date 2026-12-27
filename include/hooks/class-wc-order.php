@@ -4,7 +4,7 @@
 * @Last modified time: 2025/01/19 22:52:03
 */
 use PigmentDev\Ultimate_Integration_Telegram\Notifier;
-defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://pigment.dev/'>Pigment.Dev</a></small>");
+defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://blackswandev.com/'>BlackSwanDev</a></small>");
 if (!class_exists("Ultimate_Integration_Telegram_Orders")) {
   class Ultimate_Integration_Telegram_Orders extends Notifier {
     public $notif_id = [];

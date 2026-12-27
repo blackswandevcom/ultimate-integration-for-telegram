@@ -1698,5 +1698,5 @@ msgid "pigmentdev"
 msgstr ""
 
 #. Author URI of the plugin/theme
-msgid "https://pigment.dev/"
+msgid "https://blackswandev.com/"
 msgstr ""

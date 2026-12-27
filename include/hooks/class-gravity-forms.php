@@ -4,7 +4,7 @@
  * @Last modified time: 2025/09/04 02:05:50
  */
 use PigmentDev\Ultimate_Integration_Telegram\Notifier;
-defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://pigment.dev/'>Pigment.Dev</a></small>");
+defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://blackswandev.com/'>BlackSwanDev</a></small>");
 if (!class_exists("Ultimate_Integration_Telegram_GF_Hook")) {
   class Ultimate_Integration_Telegram_GF_Hook extends Notifier {
     public $supported_events = array( "gf_form_submission", );

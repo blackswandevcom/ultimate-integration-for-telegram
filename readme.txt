@@ -1,10 +1,10 @@
 === Ultimate Integration for Telegram ===
 Version: 1.5.4
 Stable tag: 1.5.4
-Author: Pigment.Dev
+Author: BlackSwanDev
 Donate link: https://pigment.dev/contact/
-Author URI: https://pigment.dev/
-Plugin URI: https://pigment.dev/ultimate-integration-for-telegram/
+Author URI: https://blackswandev.com/
+Plugin URI: https://github.com/blackswandevcom/ultimate-integration-for-telegram/
 Contributors: amirhpcom, pigmentdev
 Tags: woocommerce, telegram, notification, automation
 Tested up to: 6.8
@@ -12,7 +12,7 @@ WC requires at least: 5.0
 WC tested up to: 10.1
 Text Domain: ultimate-integration-for-telegram
 Domain Path: /languages
-Copyright: (c) Pigment.Dev, All rights reserved.
+Copyright: (c) BlackSwanDev, All rights reserved.
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -190,7 +190,7 @@ This plugin is provided "as is" without any warranties, express or implied. Whil
 == Contribution and Support ==
 We welcome contributions to improve the plugin! If you have feature requests, bug reports, or suggestions, please create a GitHub issue or pull request.
 
-Github Repository: [https://github.com/pigment-dev/ultimate-integration-for-telegram](https://github.com/pigment-dev/ultimate-integration-for-telegram)
+Github Repository: [https://github.com/blackswandevcom/ultimate-integration-for-telegram](https://github.com/blackswandevcom/ultimate-integration-for-telegram)
 
 For support, contact us at **[support (at) pigment (dot) dev](mailto:support@pigment.dev)**.
 
@@ -242,7 +242,7 @@ Please report security bugs found in the source code of the Ultimate Integration
 You need a Telegram bot. Follow the instructions in the plugin to set it up via BotFather.
 
 = How can I contribute to this plugin? =
-You can help us improve our works by committing your changes to [pigment-dev/ultimate-integration-for-telegram](https://github.com/pigment-dev/ultimate-integration-for-telegram)
+You can help us improve our works by committing your changes to [blackswandevcom/ultimate-integration-for-telegram](https://github.com/blackswandevcom/ultimate-integration-for-telegram)
 
 = Does the plugin support WooCommerce add-ons? =
 Yes, it supports major WooCommerce add-ons like WooCommerce Subscription, WooCommerce Membership, and WooCommerce Booking.
@@ -268,7 +268,7 @@ Upgrade to enjoy the latest features and stability improvements.
 * Fixed not sending notifications when product stock is restored by order cancellation.
 
 
-For the full changelog, please view the [Github Repository](https://github.com/pigment-dev/ultimate-integration-for-telegram?tab=readme-ov-file#changelog)
+For the full changelog, please view the [Github Repository](https://github.com/blackswandevcom/ultimate-integration-for-telegram?tab=readme-ov-file#changelog)
 
 
 == Changelog ==
@@ -290,4 +290,4 @@ For the full changelog, please view the [Github Repository](https://github.com/p
 * Fixed formatting order totals and prices according to woocommerce settings.
 * Fixed not sending notifications when product stock is restored by order cancellation.
 
-For the full changelog, please view the [Github Repository](https://github.com/pigment-dev/ultimate-integration-for-telegram?tab=readme-ov-file#changelog)
+For the full changelog, please view the [Github Repository](https://github.com/blackswandevcom/ultimate-integration-for-telegram?tab=readme-ov-file#changelog)

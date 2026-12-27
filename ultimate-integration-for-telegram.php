@@ -4,9 +4,9 @@
  * Description: Integrate Telegram with WordPress, WooCommerce, and a wide range of plugins. Send customized notifications to channels, groups, bots, or private chats with built-in advanced translation and string replacement tools.
  * Version: 1.5.4
  * Stable tag: 1.5.4
- * Author: Pigment.Dev
- * Author URI: https://pigment.dev/
- * Plugin URI: https://pigment.dev/ultimate-integration-for-telegram/
+ * Author: BlackSwanDev
+ * Author URI: https://blackswandev.com/
+ * Plugin URI: https://github.com/blackswandevcom/ultimate-integration-for-telegram/
  * Contributors: amirhpcom, pigmentdev
  * Tags: woocommerce, telegram, notification
  * Requires PHP: 7.4
@@ -16,7 +16,7 @@
  * WC tested up to: 10.1
  * Text Domain: ultimate-integration-for-telegram
  * Domain Path: /languages
- * Copyright: (c) Pigment.Dev, All rights reserved.
+ * Copyright: (c) BlackSwanDev, All rights reserved.
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * @Last modified by: amirhp-com <its@amirhp.com>
@@ -32,7 +32,7 @@ use Longman\TelegramBot\Exception\TelegramLogException;
 use Longman\TelegramBot\Exception\TelegramException;
 use Longman\TelegramBot\Entities\Entity;
 
-defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://pigment.dev/'>Pigment.Dev</a></small>");
+defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://blackswandev.com/'>BlackSwanDev</a></small>");
 
 if (!class_exists("Notifier")) {
   class Notifier {
@@ -187,7 +187,7 @@ if (!class_exists("Notifier")) {
     public function add_plugin_row_meta($links, $file) {
       if ($file === plugin_basename(__FILE__)) {
         $meta_links = [
-          '<a href="https://github.com/pigment-dev/ultimate-integration-for-telegram/wiki" target="_blank" title="'.esc_attr(_x("Documentation", "plugin-meta", "ultimate-integration-for-telegram")).'">📖 ' . _x("Docs", "plugin-meta", "ultimate-integration-for-telegram") . '</a>',
+          '<a href="https://github.com/blackswandevcom/ultimate-integration-for-telegram/wiki" target="_blank" title="'.esc_attr(_x("Documentation", "plugin-meta", "ultimate-integration-for-telegram")).'">📖 ' . _x("Docs", "plugin-meta", "ultimate-integration-for-telegram") . '</a>',
           '<a href="https://patchstack.com/database/wordpress/plugin/ultimate-integration-for-telegram/vdp" target="_blank" title="'.esc_attr(_x("Vulnerability Disclosure Program", "plugin-meta", "ultimate-integration-for-telegram")).'">🛡️ ' . _x("VDP", "plugin-meta", "ultimate-integration-for-telegram") . '</a>',
           '<a href="https://wordpress.org/support/plugin/ultimate-integration-for-telegram/" target="_blank" title="'.esc_attr(_x("Community Support", "plugin-meta", "ultimate-integration-for-telegram")).'">🛟 ' . _x("Community Support", "plugin-meta", "ultimate-integration-for-telegram") . '</a>',
         ];
@@ -299,7 +299,7 @@ if (!class_exists("Notifier")) {
               ],
               [
                 ["text" => "⚙️ Setting", "url" => admin_url("options-general.php?page=" . $this->td)],
-                ["text" => "👨‍💻 Docs", "url" => "https://github.com/pigment-dev/ultimate-integration-for-telegram/wiki"],
+                ["text" => "👨‍💻 Docs", "url" => "https://github.com/blackswandevcom/ultimate-integration-for-telegram/wiki"],
               ],
             ];
 

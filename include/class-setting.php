@@ -4,7 +4,7 @@
 * @Last modified time: 2025/02/23 21:25:11
 */
 use PigmentDev\Ultimate_Integration_Telegram\Notifier;
-defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://pigment.dev/'>Pigment.Dev</a></small>");
+defined("ABSPATH") or die("<h2>Unauthorized Access!</h2><hr><small>Ultimate Integration for Telegram :: Developed by <a href='https://blackswandev.com/'>BlackSwanDev</a></small>");
 if (!class_exists("Ultimate_Integration_Telegram_Setting")) {
   class Ultimate_Integration_Telegram_Setting extends Notifier {
     protected $setting_key = "ultimate_integrations_telegram__settings";
@@ -239,7 +239,7 @@ if (!class_exists("Ultimate_Integration_Telegram_Setting")) {
                   "slug" => "api_base_uri",
                   "caption" => "🔐 " . esc_html__("Advanced: Custom API Base URI", "ultimate-integration-for-telegram"),
                   "desc" => sprintf(__('Paste the API Base URI you want to use for Telegram API requests (e.g. when you are using a self-hosted Telegram server or Cloudflare Worker). Default: <code>https://api.telegram.org</code><br>%s', "ultimate-integration-for-telegram"),
-                    "<a style='font-weight: bold;margin-top: 0.5rem;display: block;' href='https://github.com/pigment-dev/ultimate-integration-for-telegram/wiki/Bypass-Telegram-API-Restrictions' target='_blank'>".__("Learn how to Bypass Telegram API Restrictions/Censorship via Cloudflare Worker", "ultimate-integration-for-telegram")."</a>"),
+                    "<a style='font-weight: bold;margin-top: 0.5rem;display: block;' href='https://github.com/blackswandevcom/ultimate-integration-for-telegram/wiki/Bypass-Telegram-API-Restrictions' target='_blank'>".__("Learn how to Bypass Telegram API Restrictions/Censorship via Cloudflare Worker", "ultimate-integration-for-telegram")."</a>"),
                 ]);
                 ?>
               </tbody>
